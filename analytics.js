@@ -103,7 +103,6 @@
       '<div class="valeya-consent-copy">' +
         '<strong id="valeyaConsentTitle">La tua privacy, la tua scelta</strong>' +
         '<p>Usiamo strumenti tecnici necessari al funzionamento del sito. Con il tuo consenso, Google Analytics e Microsoft Clarity ci aiutano a capire come viene utilizzato il sito e a migliorarlo. Puoi accettare o rifiutare le statistiche; la navigazione resta disponibile in ogni caso. <a href="/privacy.html">Leggi l’informativa</a>.</p>' +
-        '<div class="valeya-cookie-settings-wrap"><button type="button" class="valeya-cookie-settings" id="valeyaCookieSettings">Gestisci preferenze</button></div>' +
       '</div>' +
       '<div class="valeya-consent-actions">' +
         '<button type="button" class="valeya-cookie-button" id="valeyaCookieReject">Rifiuta</button>' +
@@ -112,7 +111,6 @@
     document.body.appendChild(banner);
     document.getElementById('valeyaCookieAccept').addEventListener('click', function () { saveChoice('accepted'); });
     document.getElementById('valeyaCookieReject').addEventListener('click', function () { saveChoice('rejected'); });
-    document.getElementById('valeyaCookieSettings').addEventListener('click', function () { saveChoice('rejected'); });
   }
 
   function track(name, params) {
