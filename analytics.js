@@ -131,7 +131,7 @@
       track('whatsapp_click', { link_url: href });
     } else if (/^mailto:/i.test(href)) {
       track('email_click');
-    } else if (link.matches('.nav-button, .button, [data-track-contact]') ||
+    } else if (link.matches('.nav-button, [data-track-contact]') ||
                /#contatti|openContactForm=1/i.test(href)) {
       track('contact_cta_click', { link_url: href });
     }
