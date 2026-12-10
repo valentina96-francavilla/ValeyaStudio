@@ -122,6 +122,8 @@
   window.valeyaTrack = track;
 
   document.addEventListener('click', function (event) {
+    var button = event.target && event.target.closest ? event.target.closest('button#openContactForm, button[data-track-contact]') : null;
+    if (button) track('contact_form_open');
     var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
     if (!link) return;
     var href = link.getAttribute('href') || '';
@@ -154,9 +156,4 @@
     }
   }
 
-  document.addEventListener('submit', function (event) {
-    if (event.target && event.target.matches('form#contactForm')) {
-      // The form success handler calls valeyaTrack only after the API confirms receipt.
-    }
-  }, true);
 })();
